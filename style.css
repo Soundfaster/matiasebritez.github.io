@@ -122,6 +122,8 @@ blockquote strong{color:var(--purple-2)}
   transition:.25s
 }
 .primary-btn:hover{background:var(--purple-2);transform:translateY(-2px)}
+.contact-section .letter-btn{background:var(--purple-2);margin-left:14px}
+.contact-section .letter-btn:hover{background:var(--purple)}
 .text-btn{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#c9c9d0}
 .hero-image-wrap{height:calc(100vh - 72px);min-height:620px;position:relative;display:flex;align-items:flex-end;justify-content:center}
 .hero-image-frame{height:92%;width:min(100%,600px);position:relative;overflow:hidden}
