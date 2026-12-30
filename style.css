@@ -189,7 +189,7 @@ blockquote strong{color:var(--purple-2)}
 .purpose-card p{color:var(--muted);font-size:14px}
 
 /* METRICS */
-.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:48px}
+.metrics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:48px}
 .metric{border:1px solid var(--line);padding:28px;min-height:175px;background:#0b0b10}
 .metric strong{display:block;font-family:"Space Grotesk";font-size:37px;color:var(--purple-2)}
 .metric span{display:block;text-transform:uppercase;font-size:12px;font-weight:800;margin-top:6px}
